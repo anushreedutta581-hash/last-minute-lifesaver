@@ -13,6 +13,22 @@ $result = $conn->query($query);
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Last-Minute Life Saver AI</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Forces the native browser calendar picker icon to fill the entire input space and stay invisible/clickable */
+        input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            width: auto;
+            height: auto;
+            color: transparent;
+            background: transparent;
+            cursor: pointer;
+            z-index: 20;
+        }
+    </style>
 </head>
 <body class="bg-slate-900 text-slate-100 font-sans min-h-screen flex flex-col justify-between">
 
